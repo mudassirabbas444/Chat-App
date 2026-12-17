@@ -17,7 +17,7 @@ Chat App is a mobile messaging project split into two parts: an Expo/React Nativ
 - Offset-based pagination of chats and messages
 - Message deletion
 - Notification records stored in Firestore, with endpoints to send, list, mark as read and delete
-- Backend hardening with `helmet`, `cors`, request validation (`express-validator`), rate limiting dependencies and request logging (`morgan`)
+- Backend hardening with `helmet`, `cors`, request validation (`express-validator`), and request logging (`morgan`)
 
 Not yet implemented in the code: Google sign-in and the message copy and forward actions (these show "coming soon" or placeholder behavior).
 
@@ -25,7 +25,7 @@ Not yet implemented in the code: Google sign-in and the message copy and forward
 
 Mobile client (`Chat/`)
 
-- React Native 0.7x via Expo (`expo ~53`), React Navigation (stack and bottom tabs)
+- React Native via Expo (`expo ~53`), React Navigation (stack and bottom tabs)
 - `react-native-gifted-chat` for the chat UI
 - Firebase JS SDK (Auth, Firestore, Storage, Messaging)
 - `expo-image-picker`, `expo-document-picker`, `expo-notifications`, AsyncStorage
